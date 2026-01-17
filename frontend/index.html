@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaibhav Artificial Eye Care Centre</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2B3E3A',
+            brandDark: '#21302C',
+            pistachio: '#B7E7A1'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* ---------- HERO BACKGROUND ---------- */
+    .hero-bg {
+      background:
+        linear-gradient(180deg, rgba(6,182,212,0.55), rgba(56,189,248,0.35)),
+        url('./images/hero-bg.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* ---------- ANIMATIONS ---------- */
+    .fade-up {
+      animation: fadeUp 1s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card {
+      transition: all .35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,.12);
+    }
+
+    .alert {
+      animation: slideDown 0.3s ease;
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(-10px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-cyan-50 to-sky-100 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<header class="fixed top-0 w-full z-50 bg-white/20 backdrop-blur shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+    <h1 class="text-lg font-semibold text-brand">
+      Vaibhav Eye Care
+    </h1>
+
+     <a href="#appointment"
+       class="text-sm bg-brand text-white px-4 py-2 rounded-full hover:bg-brandDark transition">
+      Book
+    </a>
+  </div>
+</header>
+
+<!-- ================= ALERT MESSAGES ================= -->
+<div id="alert-container" class="fixed top-20 right-4 z-40 space-y-3"></div>
+
+<!-- ================= HERO ================= -->
+<section class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-3xl mx-auto px-6 text-center text-white fade-up">
+    <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold leading-tight">
+      Precision Artificial Eye<br class="hidden sm:block">
+      Care With Compassion
+    </h2>
+
+    <p class="mt-6 text-base sm:text-lg opacity-90">
+      Custom ocular prosthetics designed for realism, comfort and confidence.
+    </p>
+
+    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#appointment"
+        class="bg-brand hover:bg-brandDark px-8 py-3 rounded-full font-medium transition">
+        Book Consultation
+      </a>
+      <a href="#services"
+         class="border border-white/40 px-8 py-3 rounded-full hover:bg-white/20 transition">
+        View Services
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="py-16">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+    <div class="card p-6 rounded-2xl bg-white/10 backdrop-blur">
+      <i class="fas fa-users text-4xl text-brand mb-3"></i>
+      <h3 class="text-3xl font-bold">1250+</h3>
+      <p class="text-sm text-gray-500">Patients Treated</p>
+    </div>
+    <div class="card p-6 rounded-2xl bg-white/10 backdrop-blur">
+      <i class="fas fa-calendar-check text-4xl text-brand mb-3"></i>
+      <h3 class="text-3xl font-bold">15+</h3>
+      <p class="text-sm text-gray-500">Years Experience</p>
+    </div>
+    <div class="card p-6 rounded-2xl bg-white/10 backdrop-blur">
+      <i class="fas fa-star text-4xl text-brand mb-3"></i>
+      <h3 class="text-3xl font-bold">99%</h3>
+      <p class="text-sm text-gray-500">Satisfaction</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-semibold text-center mb-12">
+      Our Specialized Services
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="card bg-white/10 p-8 rounded-2xl backdrop-blur">
+        <h3 class="font-semibold text-lg mb-3 text-brand">
+          Standard Acrylic Eye
+        </h3>
+        <p class="text-sm text-gray-600 mb-6">
+          Hand-crafted acrylic prosthesis with natural appearance.
+        </p>
+        <p class="text-2xl font-bold mb-6">₹10,000</p>
+        <a href="#appointment" class="block text-center bg-brand text-white py-3 rounded-xl hover:bg-brandDark transition">
+          Book
+        </a>
+      </div>
+
+      <div class="card bg-white/10 p-8 rounded-2xl ring-2 ring-brand backdrop-blur">
+        <span class="text-xs bg-brand text-white px-3 py-1 rounded-full">
+          Most Preferred
+        </span>
+        <h3 class="font-semibold text-lg mt-4 mb-3 text-brand">
+          Digital Iris Prosthesis
+        </h3>
+        <p class="text-sm text-gray-600 mb-6">
+          High-definition iris matching using digital imaging.
+        </p>
+        <p class="text-2xl font-bold mb-6">₹25,000</p>
+        <a href="#appointment" class="block text-center bg-brand text-white py-3 rounded-xl hover:bg-brandDark transition">
+          Book
+        </a>
+      </div>
+
+      <div class="card bg-white/10 p-8 rounded-2xl backdrop-blur">
+        <h3 class="font-semibold text-lg mb-3 text-brand">
+          Scleral Shell
+        </h3>
+        <p class="text-sm text-gray-600 mb-6">
+          Cosmetic shell worn over existing eye.
+        </p>
+        <p class="text-2xl font-bold mb-6">₹18,000</p>
+        <a href="#appointment" class="block text-center bg-brand text-white py-3 rounded-xl hover:bg-brandDark transition">
+          Book
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY / PAST WORK ================= -->
+<section id="gallery" class="py-20">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-semibold text-center mb-8">
+      Our Past Work
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="card overflow-hidden rounded-2xl bg-gray-300 flex items-center justify-center h-48">
+        <img src="../WhatsApp Image 2026-01-17 at 5.18.32 PM.jpeg" alt="Prosthetic eye work" class="w-full h-full object-cover">
+      </div>
+
+      <div class="card overflow-hidden rounded-2xl bg-gray-300 flex items-center justify-center h-48">
+        <img src="../WhatsApp Image 2026-01-17 at 5.18.31 PM (2).jpeg" alt="Patient consultation" class="w-full h-full object-cover">
+      </div>
+
+      <div class="card overflow-hidden rounded-2xl bg-gray-300 flex items-center justify-center h-48">
+        <img src="../WhatsApp Image 2026-01-17 at 5.18.31 PM.jpeg" alt="Lab craftsmanship" class="w-full h-full object-cover">
+      </div>
+
+      <div class="card overflow-hidden rounded-2xl bg-gray-300 flex items-center justify-center h-48">
+        <img src="../WhatsApp Image 2026-01-17 at 5.18.31 PM (1).jpeg" alt="Digital iris imaging" class="w-full h-full object-cover">
+      </div>
+
+      <div class="card overflow-hidden rounded-2xl bg-gray-300 flex items-center justify-center h-48">
+        <img src="../WhatsApp Image 2026-01-17 at 5.18.32 PM.jpeg" alt="Fitting session" class="w-full h-full object-cover">
+      </div>
+
+      <div class="card overflow-hidden rounded-2xl bg-gray-300 flex items-center justify-center h-48">
+        <img src="../WhatsApp Image 2026-01-17 at 5.18.31 PM (2).jpeg" alt="Finished prosthesis" class="w-full h-full object-cover">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPOINTMENT ================= -->
+<section id="appointment" class="py-20">
+  <div class="max-w-lg mx-auto bg-white/10 p-8 rounded-2xl shadow fade-up backdrop-blur">
+    <h2 class="text-2xl font-semibold text-center mb-6">
+      Book Appointment
+    </h2>
+
+    <form id="appointmentForm" class="space-y-5">
+      <input type="text" id="fullName" placeholder="Full Name"
+             class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand" required>
+
+      <input type="tel" id="phone" placeholder="Phone Number"
+             class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand" required>
+
+      <input type="date" id="appointmentDate"
+             class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand" required>
+
+      <button type="submit" class="w-full bg-brand text-white py-3 rounded-xl font-medium hover:bg-brandDark transition" id="submitBtn">
+        Request Appointment
+      </button>
+
+      <p class="text-xs text-center text-gray-600 flex justify-center gap-2">
+        <i class="fas fa-lock"></i> Confidential & Secure
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-sky-900 text-gray-200 py-10">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+    <div class="text-center md:text-left">
+      <h4 class="text-white font-semibold">Vaibhav Artificial Eye Care Centre</h4>
+      <address class="not-italic text-sm text-gray-300 mt-2">
+        624/4, Sunday Market<br>
+        Nathupura, Burari<br>
+        Delhi - 110084
+      </address>
+    </div>
+
+    <div class="text-center md:text-right">
+      <p class="text-sm"><strong>Phone:</strong> <a href="tel:+919278636714" class="text-pistachio hover:underline">+91 92786 36714</a>, <a href="tel:+919871182788" class="text-pistachio hover:underline">+91 98711 82788</a></p>
+      <p class="text-xs text-gray-400 mt-2">Trusted Since 1998</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Form submission handler
+  const appointmentForm = document.getElementById('appointmentForm');
+  const submitBtn = document.getElementById('submitBtn');
+
+  appointmentForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    const name = document.getElementById('fullName').value;
+    const phone = document.getElementById('phone').value;
+    const date = document.getElementById('appointmentDate').value;
+
+    // Disable button and show loading state
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+
+    try {
+      const response = await fetch('http://localhost:3000/api/send-appointment', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ name, phone, date })
+      });
+
+      const data = await response.json();
+
+      if (response.ok) {
+        showAlert('✓ Appointment request submitted successfully! Check your email.', 'success');
+        appointmentForm.reset();
+      } else {
+        showAlert('✗ ' + (data.error || 'Failed to submit appointment'), 'error');
+      }
+    } catch (error) {
+      console.error('Error:', error);
+      showAlert('✗ Connection error. Please try again later.', 'error');
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = 'Request Appointment';
+    }
+  });
+
+  // Alert notification helper
+  function showAlert(message, type = 'info') {
+    const alertContainer = document.getElementById('alert-container');
+    const alertDiv = document.createElement('div');
+    
+    const bgColor = type === 'success' ? 'bg-green-500' : type === 'error' ? 'bg-red-500' : 'bg-blue-500';
+    
+    alertDiv.className = `alert ${bgColor} text-white px-6 py-3 rounded-lg shadow-lg flex items-center gap-3`;
+    alertDiv.innerHTML = message;
+    
+    alertContainer.appendChild(alertDiv);
+    
+    // Auto remove after 5 seconds
+    setTimeout(() => {
+      alertDiv.remove();
+    }, 5000);
+  }
+
+  // Set minimum date to today
+  const today = new Date().toISOString().split('T')[0];
+  document.getElementById('appointmentDate').min = today;
+</script>
+
+</body>
+</html>

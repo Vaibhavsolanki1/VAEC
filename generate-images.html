@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Generate Placeholder Images</title>
+</head>
+<body>
+<h1>Placeholder Images Generated</h1>
+<p>Placeholder images have been created for the gallery.</p>
+<p>Download the images below:</p>
+
+<canvas id="canvas1" width="1200" height="600"></canvas>
+<a href="#" id="download1" download="hero-bg.jpg">Download hero-bg.jpg</a><br><br>
+
+<canvas id="canvas2" width="1200" height="600"></canvas>
+<a href="#" id="download2" download="prosthetic-closeup.jpg">Download prosthetic-closeup.jpg</a><br><br>
+
+<canvas id="canvas3" width="1200" height="600"></canvas>
+<a href="#" id="download3" download="patient-consultation.jpg">Download patient-consultation.jpg</a><br><br>
+
+<canvas id="canvas4" width="1200" height="600"></canvas>
+<a href="#" id="download4" download="lab-craftsmanship.jpg">Download lab-craftsmanship.jpg</a><br><br>
+
+<canvas id="canvas5" width="1200" height="600"></canvas>
+<a href="#" id="download5" download="digital-iris.jpg">Download digital-iris.jpg</a><br><br>
+
+<canvas id="canvas6" width="1200" height="600"></canvas>
+<a href="#" id="download6" download="fitting-session.jpg">Download fitting-session.jpg</a><br><br>
+
+<canvas id="canvas7" width="1200" height="600"></canvas>
+<a href="#" id="download7" download="finished-prosthesis.jpg">Download finished-prosthesis.jpg</a>
+
+<script>
+function drawPlaceholder(canvasId, downloadId, title, color) {
+  const canvas = document.getElementById(canvasId);
+  const ctx = canvas.getContext('2d');
+  
+  // Create gradient background
+  const gradient = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+  gradient.addColorStop(0, color);
+  gradient.addColorStop(1, '#' + Math.floor(Math.random()*16777215).toString(16));
+  
+  ctx.fillStyle = gradient;
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  
+  // Draw text
+  ctx.fillStyle = 'rgba(255, 255, 255, 0.7)';
+  ctx.font = 'bold 48px Arial';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(title, canvas.width / 2, canvas.height / 2);
+  
+  // Draw icon placeholder
+  ctx.fillStyle = 'rgba(255, 255, 255, 0.5)';
+  ctx.fillRect(canvas.width / 2 - 100, canvas.height / 2 - 150, 200, 100);
+  ctx.fillText('Image', canvas.width / 2, canvas.height / 2 - 100);
+  
+  // Convert to image
+  const link = document.getElementById(downloadId);
+  link.href = canvas.toDataURL('image/jpeg', 0.9);
+}
+
+drawPlaceholder('canvas1', 'download1', 'Eye Care Clinic', '#2B3E3A');
+drawPlaceholder('canvas2', 'download2', 'Prosthetic Eye', '#4A7C7E');
+drawPlaceholder('canvas3', 'download3', 'Consultation', '#6B9DAF');
+drawPlaceholder('canvas4', 'download4', 'Lab Work', '#87CEEB');
+drawPlaceholder('canvas5', 'download5', 'Digital Imaging', '#5FB3D5');
+drawPlaceholder('canvas6', 'download6', 'Fitting Session', '#3E9BC0');
+drawPlaceholder('canvas7', 'download7', 'Final Result', '#2B7A9B');
+</script>
+</body>
+</html>
